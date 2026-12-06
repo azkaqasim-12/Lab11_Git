@@ -1,29 +1,4 @@
-
-
-# Storage Estimator - Main Version
-
-\## Project Purpose
-
-This Python program estimates the total storage required for multiple files and calculates the ideal time needed to upload them.
-
-
-
-\## How to Run
-
-1\. Make sure Python is installed.
-
-2\. Open Command Prompt in the project folder.
-
-3\. Run the following command:
-
-
-
-```bash
-
-python storage\_estimator.py
-
-```
-
+# Digital File Storage & Transfer Estimator
 
 
 4\. Enter your name, number of files, average file size in MB, and upload speed in Mbps.
