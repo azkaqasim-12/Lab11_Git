@@ -1,8 +1,6 @@
 
 
-\# Digital File Storage \& Transfer Estimator
-
-
+# Storage Estimator - Main Version
 
 \## Project Purpose
 
